@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M S Pixel Design | Professional Graphic Design & Printing Studio | Ambala Cantt</title>
+  <meta name="description" content="M S Pixel Design — Award-winning graphic designing and printing studio in Ambala Cantt, Haryana. Specialising in Logo Design, Catalogue, Brochure, Letterhead, Flyer, Price List, Flex Printing and more." />
+  <meta name="keywords" content="graphic design ambala cantt, logo design haryana, printing studio ambala, brochure design, catalogue design, M S Pixel Design, ms pixels studio" />
+  <meta property="og:title" content="M S Pixel Design | Graphic Design & Printing Studio" />
+  <meta property="og:description" content="Professional Graphic Designing & Printing Studio in Ambala Cantt, Haryana." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy:   #0e0f3b;
+      --navy2:  #13154a;
+      --orange: #f7931e;
+      --orange2:#e07f10;
+      --white:  #ffffff;
+      --offwhite:#f9f9fc;
+      --light:  #f2f3f9;
+      --text:   #16172e;
+      --muted:  #5a607a;
+      --border: #e4e6f0;
+      --r:      14px;
+      --rs:     8px;
+    }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: 'Inter', sans-serif; background: var(--offwhite); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+
+    /* ── NAVBAR ── */
+    nav {
+      background: var(--navy);
+      position: sticky; top: 0; z-index: 200;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 4vw; height: 68px;
+      box-shadow: 0 2px 32px rgba(0,0,0,.35);
+    }
+    .nav-brand {
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none;
+    }
+    .nav-icon {
+      width: 38px; height: 38px; border-radius: 9px;
+      background: var(--orange);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; color: var(--white);
+    }
+    .nav-name {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.15rem; font-weight: 800; color: var(--white);
+      letter-spacing: -.01em; line-height: 1;
+    }
+    .nav-name span { color: var(--orange); }
+    .nav-sub { font-size: 10px; color: rgba(255,255,255,.45); letter-spacing: .06em; text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; gap: 2rem; }
+    .nav-links a {
+      color: rgba(255,255,255,.65); text-decoration: none;
+      font-size: 13.5px; font-weight: 500; letter-spacing: .01em;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--orange); }
+    .nav-cta {
+      background: var(--orange); color: var(--white);
+      border: none; padding: 10px 22px; border-radius: var(--rs);
+      font-size: 13.5px; font-weight: 600; cursor: pointer;
+      font-family: 'Inter', sans-serif; text-decoration: none;
+      transition: background .2s; white-space: nowrap;
+    }
+    .nav-cta:hover { background: var(--orange2); }
+    .hamburger {
+      display: none; background: none; border: none;
+      color: var(--white); font-size: 24px; cursor: pointer; padding: 4px;
+    }
+    .mob-menu {
+      display: none; flex-direction: column; gap: 0;
+      background: var(--navy2); border-top: 1px solid rgba(255,255,255,.07);
+    }
+    .mob-menu a {
+      padding: 14px 5vw; color: rgba(255,255,255,.75);
+      text-decoration: none; font-size: 14px; font-weight: 500;
+      border-bottom: 1px solid rgba(255,255,255,.06);
+      transition: color .15s;
+    }
+    .mob-menu a:hover { color: var(--orange); }
+    .mob-menu.open { display: flex; }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--navy);
+      padding: 6rem 5vw 5rem;
+      text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% -10%, rgba(247,147,30,.12) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 10% 100%, rgba(247,147,30,.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(247,147,30,.12); color: var(--orange);
+      font-size: 11px; font-weight: 600; letter-spacing: .15em;
+      text-transform: uppercase; padding: 6px 18px;
+      border-radius: 100px; border: 1px solid rgba(247,147,30,.3);
+      margin-bottom: 1.8rem;
+    }
+    .badge-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); animation: blink 2s infinite; }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:.25} }
+    .hero h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2.8rem, 6.5vw, 5rem);
+      font-weight: 800; line-height: 1.04;
+      letter-spacing: -.025em; color: var(--white);
+      margin-bottom: .4rem;
+    }
+    .hero h1 span { color: var(--orange); }
+    .hero-tag {
+      font-size: 11.5px; letter-spacing: .22em; text-transform: uppercase;
+      color: rgba(247,147,30,.6); font-weight: 600; margin-bottom: 1.5rem;
+    }
+    .hero-desc {
+      font-size: 1.05rem; color: rgba(255,255,255,.58);
+      max-width: 540px; margin: 0 auto 2.8rem; line-height: 1.85;
+    }
+    .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 4rem; }
+    .btn-p {
+      background: var(--orange); color: var(--white);
+      border: none; padding: 15px 36px; border-radius: var(--rs);
+      font-size: 14px; font-weight: 600; cursor: pointer;
+      font-family: 'Inter', sans-serif; text-decoration: none;
+      transition: background .2s, transform .15s; display: inline-block;
+      box-shadow: 0 4px 20px rgba(247,147,30,.35);
+    }
+    .btn-p:hover { background: var(--orange2); transform: translateY(-2px); }
+    .btn-g {
+      background: transparent; color: var(--white);
+      border: 1px solid rgba(255,255,255,.22); padding: 15px 36px;
+      border-radius: var(--rs); font-size: 14px; font-weight: 500;
+      cursor: pointer; font-family: 'Inter', sans-serif; text-decoration: none;
+      transition: background .2s; display: inline-block;
+    }
+    .btn-g:hover { background: rgba(255,255,255,.08); }
+    .stats-row {
+      display: flex; justify-content: center; gap: 4rem; flex-wrap: wrap;
+      border-top: 1px solid rgba(255,255,255,.09); padding-top: 3rem;
+    }
+    .stat-n {
+      font-family: 'Syne', sans-serif;
+      font-size: 2.4rem; font-weight: 800; color: var(--orange); line-height: 1;
+    }
+    .stat-l { font-size: 11px; color: rgba(255,255,255,.4); text-transform: uppercase; letter-spacing: .08em; margin-top: 4px; }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--white); border-bottom: 1px solid var(--border);
+      padding: 1.2rem 5vw;
+      display: flex; align-items: center; justify-content: center;
+      gap: 2.5rem; flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 13px; font-weight: 500; color: var(--muted);
+    }
+    .trust-item i { color: var(--orange); font-size: 18px; }
+
+    /* ── GENERIC SECTION ── */
+    .sec { padding: 5rem 5vw; }
+    .sec-inner { max-width: 1120px; margin: 0 auto; }
+    .eyebrow {
+      font-size: 11px; font-weight: 700; letter-spacing: .18em;
+      text-transform: uppercase; color: var(--orange); margin-bottom: .5rem;
+    }
+    .sec-title {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.55rem, 3vw, 2.1rem);
+      font-weight: 800; color: var(--text); margin-bottom: .6rem; line-height: 1.2;
+    }
+    .bar { width: 44px; height: 4px; background: var(--orange); border-radius: 3px; margin-bottom: 1.2rem; }
+    .sec-desc { font-size: .95rem; color: var(--muted); line-height: 1.85; max-width: 580px; margin-bottom: 2.5rem; }
+
+    /* ── ABOUT ── */
+    .about-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .about-visual {
+      background: var(--navy); border-radius: var(--r);
+      aspect-ratio: 5/4; position: relative; overflow: hidden;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+    }
+    .about-visual::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 60% 30%, rgba(247,147,30,.18) 0%, transparent 65%);
+    }
+    .about-visual i { font-size: 5.5rem; color: var(--orange); position: relative; }
+    .about-visual p { font-size: 13px; color: rgba(255,255,255,.4); position: relative; letter-spacing: .06em; text-transform: uppercase; }
+    .about-float {
+      position: absolute; bottom: 20px; right: 20px;
+      background: var(--orange); color: var(--white);
+      border-radius: 10px; padding: 12px 16px;
+      font-size: 12px; font-weight: 600; text-align: center; line-height: 1.4;
+    }
+    .about-float span { font-size: 22px; font-family: 'Syne', sans-serif; font-weight: 800; display: block; }
+    .about-body p { font-size: .95rem; color: var(--muted); line-height: 1.85; margin-bottom: 1rem; }
+    .about-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1.2rem; }
+    .tag {
+      background: rgba(247,147,30,.1); color: var(--orange);
+      border: 1px solid rgba(247,147,30,.25);
+      font-size: 12px; font-weight: 500; padding: 5px 14px; border-radius: 100px;
+    }
+
+    /* ── SERVICES ── */
+    .sec-alt { background: var(--white); }
+    .cat-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--navy); color: var(--white);
+      font-size: 12px; font-weight: 600; letter-spacing: .08em;
+      text-transform: uppercase; padding: 6px 16px; border-radius: 6px;
+      margin: 2.2rem 0 1.2rem;
+    }
+    .cat-pill span { color: var(--orange); font-size: 16px; }
+    .svc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+    .svc-card {
+      background: var(--offwhite); border: 1px solid var(--border);
+      border-radius: var(--r); padding: 1.4rem 1.1rem;
+      transition: border-color .2s, transform .2s, box-shadow .2s;
+      position: relative; cursor: default;
+    }
+    .svc-card:hover {
+      border-color: var(--orange); transform: translateY(-4px);
+      box-shadow: 0 12px 30px rgba(247,147,30,.12);
+    }
+    .svc-card.hot { border-color: var(--orange); border-width: 1.5px; background: var(--white); }
+    .hot-badge {
+      position: absolute; top: -12px; left: 14px;
+      background: var(--orange); color: var(--white);
+      font-size: 9.5px; font-weight: 700; padding: 3px 11px;
+      border-radius: 100px; letter-spacing: .06em; text-transform: uppercase;
+      box-shadow: 0 2px 8px rgba(247,147,30,.4);
+    }
+    .svc-ico { font-size: 26px; color: var(--orange); margin-bottom: 12px; display: block; }
+    .svc-name { font-size: 13.5px; font-weight: 600; margin-bottom: 6px; color: var(--text); }
+    .svc-desc { font-size: 12px; color: var(--muted); line-height: 1.6; }
+
+    /* ── PROCESS ── */
+    .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+    .step-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--r); padding: 1.8rem 1.4rem;
+      position: relative; transition: box-shadow .2s;
+    }
+    .step-card:hover { box-shadow: 0 8px 28px rgba(0,0,0,.07); }
+    .step-n {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--navy); color: var(--orange);
+      font-family: 'Syne', sans-serif; font-size: 15px; font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 1.1rem;
+    }
+    .step-card h3 { font-size: 15px; font-weight: 600; margin-bottom: 8px; color: var(--text); }
+    .step-card p { font-size: 13px; color: var(--muted); line-height: 1.7; }
+    .step-line {
+      display: none;
+      position: absolute; top: 44px; right: -10%; width: 20%;
+      height: 2px; background: var(--orange); opacity: .3;
+    }
+
+    /* ── WHY US ── */
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+    .why-card {
+      display: flex; align-items: flex-start; gap: 14px;
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--r); padding: 1.4rem;
+      transition: box-shadow .2s;
+    }
+    .why-card:hover { box-shadow: 0 6px 22px rgba(0,0,0,.06); }
+    .why-ico {
+      flex-shrink: 0; width: 46px; height: 46px; border-radius: 11px;
+      background: rgba(247,147,30,.1);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; color: var(--orange);
+    }
+    .why-card h3 { font-size: 14px; font-weight: 600; margin-bottom: 5px; color: var(--text); }
+    .why-card p { font-size: 12.5px; color: var(--muted); line-height: 1.65; }
+
+    /* ── TESTIMONIALS ── */
+    .testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; }
+    .testi-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--r); padding: 1.6rem 1.6rem 1.4rem;
+      border-top: 4px solid var(--orange);
+      transition: box-shadow .2s;
+    }
+    .testi-card:hover { box-shadow: 0 8px 28px rgba(0,0,0,.07); }
+    .testi-stars { color: var(--orange); font-size: 16px; letter-spacing: 2px; margin-bottom: 12px; }
+    .testi-card blockquote {
+      font-size: 14px; color: var(--muted); line-height: 1.8;
+      font-style: italic; margin-bottom: 16px;
+    }
+    .testi-card blockquote::before { content: '\201C'; font-size: 2.5rem; color: var(--orange); line-height: 0; vertical-align: -.5rem; margin-right: 4px; }
+    .testi-author { display: flex; align-items: center; gap: 12px; }
+    .testi-avatar {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: var(--navy);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Syne', sans-serif; font-size: 15px; font-weight: 800; color: var(--orange);
+      flex-shrink: 0;
+    }
+    .testi-name { font-size: 13.5px; font-weight: 600; color: var(--text); }
+    .testi-role { font-size: 12px; color: var(--muted); }
+
+    /* ── CONTACT ── */
+    .contact-sec { background: var(--navy); }
+    .contact-sec .eyebrow { color: var(--orange); }
+    .contact-sec .sec-title { color: var(--white); }
+    .contact-sec .sec-desc { color: rgba(255,255,255,.5); }
+    .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: start; }
+    .addr-card {
+      background: rgba(247,147,30,.1); border: 1px solid rgba(247,147,30,.25);
+      border-radius: var(--r); padding: 1.5rem 1.6rem;
+      display: flex; align-items: flex-start; gap: 14px; margin-bottom: 1.4rem;
+    }
+    .addr-card i { font-size: 28px; color: var(--orange); flex-shrink: 0; margin-top: 3px; }
+    .addr-lbl { font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--orange); margin-bottom: 6px; }
+    .addr-val { font-size: 15px; font-weight: 500; color: var(--white); line-height: 1.7; }
+    .phones-col { display: flex; flex-direction: column; gap: 10px; margin-bottom: 1.4rem; }
+    .ph-row {
+      display: flex; align-items: center; gap: 12px;
+      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--rs); padding: 12px 16px;
+      text-decoration: none; color: var(--white); font-size: 14px; font-weight: 500;
+      transition: background .2s;
+    }
+    .ph-row i { color: var(--orange); font-size: 18px; flex-shrink: 0; }
+    .ph-row:hover { background: rgba(247,147,30,.12); border-color: rgba(247,147,30,.3); }
+    .social-row { display: flex; gap: 10px; flex-wrap: wrap; }
+    .soc-btn {
+      display: flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--rs); padding: 10px 16px;
+      text-decoration: none; color: rgba(255,255,255,.75); font-size: 13px; font-weight: 500;
+      transition: background .2s;
+    }
+    .soc-btn i { color: var(--orange); }
+    .soc-btn:hover { background: rgba(247,147,30,.14); }
+    .cta-box {
+      background: rgba(247,147,30,.1); border: 1px solid rgba(247,147,30,.25);
+      border-radius: var(--r); padding: 2.2rem 2rem; text-align: center;
+    }
+    .cta-box h3 {
+      font-family: 'Syne', sans-serif; font-size: 1.35rem; font-weight: 800;
+      color: var(--white); margin-bottom: .5rem;
+    }
+    .cta-box p { font-size: 13.5px; color: rgba(255,255,255,.5); line-height: 1.7; margin-bottom: 1.6rem; }
+    .cta-box .btn-p { display: block; width: 100%; text-align: center; margin-bottom: 10px; }
+    .cta-box .btn-g { display: block; width: 100%; text-align: center; color: rgba(255,255,255,.7); border-color: rgba(255,255,255,.18); }
+    .hours-row { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 1.2rem; font-size: 12.5px; color: rgba(255,255,255,.4); }
+    .hours-row i { color: var(--orange); }
+    .map-placeholder {
+      margin-top: 1.5rem; border-radius: var(--rs);
+      border: 1px solid rgba(255,255,255,.1); overflow: hidden; height: 180px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+      background: rgba(0,0,0,.15);
+    }
+    .map-placeholder i { font-size: 32px; color: var(--orange); }
+    .map-placeholder p { font-size: 12px; color: rgba(255,255,255,.35); }
+    .map-placeholder a { font-size: 12.5px; color: var(--orange); text-decoration: none; font-weight: 500; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #080921; color: rgba(255,255,255,.3);
+      padding: 2.5rem 5vw; text-align: center;
+    }
+    .footer-brand {
+      font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 800;
+      color: var(--white); margin-bottom: .5rem;
+    }
+    .footer-brand span { color: var(--orange); }
+    footer p { font-size: 12.5px; line-height: 1.9; }
+    footer a { color: rgba(255,255,255,.35); text-decoration: none; transition: color .15s; }
+    footer a:hover { color: var(--orange); }
+    .footer-divider { width: 40px; height: 2px; background: var(--orange); border-radius: 2px; margin: 1rem auto; opacity: .5; }
+
+    /* ── WHATSAPP FLOAT ── */
+    .wa-btn {
+      position: fixed; bottom: 26px; right: 26px; z-index: 500;
+      background: #25d366; color: var(--white);
+      width: 58px; height: 58px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 28px; text-decoration: none;
+      box-shadow: 0 4px 20px rgba(37,211,102,.45);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .wa-btn:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,.55); }
+    .wa-tooltip {
+      position: absolute; right: 68px; top: 50%; transform: translateY(-50%);
+      background: var(--text); color: var(--white);
+      font-size: 11.5px; font-weight: 500; padding: 5px 12px;
+      border-radius: 6px; white-space: nowrap; opacity: 0;
+      pointer-events: none; transition: opacity .2s;
+    }
+    .wa-btn:hover .wa-tooltip { opacity: 1; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 860px) {
+      .nav-links { display: none; }
+      .nav-cta { display: none; }
+      .hamburger { display: block; }
+      .about-wrap { grid-template-columns: 1fr; gap: 2.5rem; }
+      .contact-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+      .stats-row { gap: 2rem; }
+    }
+    @media (max-width: 500px) {
+      .hero { padding: 4rem 5vw 3.5rem; }
+      .hero-btns { flex-direction: column; align-items: center; }
+      .btn-p, .btn-g { width: 100%; max-width: 300px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav>
+  <a class="nav-brand" href="#">
+    <div class="nav-icon"><i class="ti ti-color-swatch"></i></div>
+    <div>
+      <div class="nav-name">M S <span>Pixel</span> Design</div>
+      <div class="nav-sub">Design &amp; Printing Studio</div>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#why">Why Us</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a class="nav-cta" href="tel:+919729294772">
+    <i class="ti ti-phone" style="margin-right:5px;font-size:13px;"></i>Call Now
+  </a>
+  <button class="hamburger" onclick="document.querySelector('.mob-menu').classList.toggle('open')" aria-label="Menu">
+    <i class="ti ti-menu-2"></i>
+  </button>
+</nav>
+<div class="mob-menu">
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#process">Our Process</a>
+  <a href="#why">Why Choose Us</a>
+  <a href="#reviews">Client Reviews</a>
+  <a href="#contact">Contact Us</a>
+  <a href="tel:+919729294772" style="color:var(--orange);font-weight:600;">
+    <i class="ti ti-phone"></i> &nbsp;+91 97292 94772
+  </a>
+</div>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero-badge">
+    <div class="badge-dot"></div>
+    Award-Winning Creative Studio — Ambala Cantt, Haryana
+  </div>
+  <h1>M S <span>Pixel</span> Design</h1>
+  <p class="hero-tag">Where Creativity Meets Precision</p>
+  <p class="hero-desc">
+    Your trusted partner for end-to-end graphic designing and printing solutions.
+    We craft compelling visual identities that elevate your brand, engage your audience,
+    and drive real business results.
+  </p>
+  <div class="hero-btns">
+    <a class="btn-p" href="#contact">Get a Free Quote &rarr;</a>
+    <a class="btn-g" href="#services">Explore Our Services</a>
+  </div>
+  <div class="stats-row">
+    <div><div class="stat-n">500+</div><div class="stat-l">Projects Delivered</div></div>
+    <div><div class="stat-n">200+</div><div class="stat-l">Happy Clients</div></div>
+    <div><div class="stat-n">8+</div><div class="stat-l">Years of Excellence</div></div>
+    <div><div class="stat-n">100%</div><div class="stat-l">Client Satisfaction</div></div>
+  </div>
+</section>
+
+<!-- ══ TRUST BAR ══ -->
+<div class="trust-bar">
+  <div class="trust-item"><i class="ti ti-shield-check"></i> Quality Guaranteed</div>
+  <div class="trust-item"><i class="ti ti-clock"></i> On-Time Delivery</div>
+  <div class="trust-item"><i class="ti ti-refresh"></i> Unlimited Revisions</div>
+  <div class="trust-item"><i class="ti ti-headset"></i> Dedicated Support</div>
+  <div class="trust-item"><i class="ti ti-currency-rupee"></i> Affordable Pricing</div>
+</div>
+
+<!-- ══ ABOUT ══ -->
+<section class="sec" id="about">
+  <div class="sec-inner">
+    <div class="about-wrap">
+      <div class="about-visual">
+        <i class="ti ti-palette"></i>
+        <p>Est. 2016 &mdash; Ambala Cantt</p>
+        <div class="about-float">
+          <span>8+</span>
+          Years of<br>Creative Excellence
+        </div>
+      </div>
+      <div class="about-body">
+        <p class="eyebrow">About Us</p>
+        <h2 class="sec-title">Building Brands That Leave a Lasting Impression</h2>
+        <div class="bar"></div>
+        <p>
+          M S Pixel Design is a full-service graphic designing and printing studio headquartered in
+          Ambala Cantt, Haryana. Since 2016, we have partnered with startups, SMEs, and established
+          enterprises across India to deliver powerful, purposeful design that drives growth.
+        </p>
+        <p>
+          Our team combines strategic thinking with creative execution — ensuring every logo, brochure,
+          catalogue, or print material we produce is not merely aesthetically impressive, but also
+          functionally effective for your business goals.
+        </p>
+        <p>
+          We believe that great design is the most powerful investment a brand can make.
+          From concept to final delivery, we are with you at every step.
+        </p>
+        <div class="about-tags">
+          <span class="tag">Logo Design</span>
+          <span class="tag">Catalogue</span>
+          <span class="tag">Brochure</span>
+          <span class="tag">Letterhead</span>
+          <span class="tag">Flyer</span>
+          <span class="tag">Price List</span>
+          <span class="tag">Flex Printing</span>
+          <span class="tag">Packaging</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══ -->
+<section class="sec sec-alt" id="services">
+  <div class="sec-inner">
+    <p class="eyebrow">Our Services</p>
+    <h2 class="sec-title">Complete Design &amp; Printing Solutions Under One Roof</h2>
+    <div class="bar"></div>
+    <p class="sec-desc">
+      From brand identity creation to large-format printing, M S Pixel Design offers a comprehensive
+      suite of creative services tailored to the unique needs of every business.
+    </p>
+
+    <!-- DESIGNING -->
+    <div class="cat-pill"><span>🎨</span> Designing Services</div>
+    <div class="svc-grid">
+      <div class="svc-card hot">
+        <div class="hot-badge">Most Popular</div>
+        <i class="ti ti-vector-bezier-2 svc-ico"></i>
+        <div class="svc-name">Logo Design</div>
+        <div class="svc-desc">Distinctive, memorable logos that define your brand's identity and communicate your values at a glance.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-book-2 svc-ico"></i>
+        <div class="svc-name">Catalogue Design</div>
+        <div class="svc-desc">Professionally structured product catalogues that showcase your offerings and compel buyers to act.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-file-text svc-ico"></i>
+        <div class="svc-name">Letterhead Design</div>
+        <div class="svc-desc">Elegant company letterheads that lend authority and consistency to every business communication.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-layout-columns svc-ico"></i>
+        <div class="svc-name">Brochure Design</div>
+        <div class="svc-desc">Compelling bi-fold and tri-fold brochures that narrate your brand story with clarity and visual impact.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-speakerphone svc-ico"></i>
+        <div class="svc-name">Flyer Design</div>
+        <div class="svc-desc">High-impact promotional flyers for events, product launches, and seasonal offers.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-list-details svc-ico"></i>
+        <div class="svc-name">Price List Design</div>
+        <div class="svc-desc">Clean, branded price lists that present your offerings clearly while reinforcing professional credibility.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-id-badge-2 svc-ico"></i>
+        <div class="svc-name">Visiting Card Design</div>
+        <div class="svc-desc">Premium business cards crafted to make an immediate, powerful first impression.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-layout svc-ico"></i>
+        <div class="svc-name">Social Media Design</div>
+        <div class="svc-desc">Scroll-stopping creatives for Instagram, Facebook, and YouTube that grow your online presence.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-box svc-ico"></i>
+        <div class="svc-name">Packaging Design</div>
+        <div class="svc-desc">Innovative product packaging that stands out on shelves and reinforces your brand identity.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-certificate svc-ico"></i>
+        <div class="svc-name">Certificate &amp; ID Card</div>
+        <div class="svc-desc">Professionally designed certificates, identity cards, and official stationery for organisations.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-calendar-event svc-ico"></i>
+        <div class="svc-name">Invitation &amp; Card Design</div>
+        <div class="svc-desc">Elegant wedding invitations, corporate event cards, and festive creatives crafted with care.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-photo-edit svc-ico"></i>
+        <div class="svc-name">Photo Editing</div>
+        <div class="svc-desc">Expert background removal, photo retouching, and product image enhancement for all platforms.</div>
+      </div>
+    </div>
+
+    <!-- PRINTING -->
+    <div class="cat-pill"><span>🖨️</span> Printing Services</div>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <i class="ti ti-printer svc-ico"></i>
+        <div class="svc-name">Offset Printing</div>
+        <div class="svc-desc">Precision bulk printing with vibrant colour accuracy for brochures, catalogues, and stationery.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-photo svc-ico"></i>
+        <div class="svc-name">Flex &amp; Banner Printing</div>
+        <div class="svc-desc">Bold, weather-resistant large-format banners, flex boards, and outdoor hoardings.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-package svc-ico"></i>
+        <div class="svc-name">Sticker &amp; Label Printing</div>
+        <div class="svc-desc">Durable custom stickers, product labels, barcode prints, and vinyl graphics.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-shirt svc-ico"></i>
+        <div class="svc-name">T-Shirt Printing</div>
+        <div class="svc-desc">High-quality custom t-shirt printing for corporate events, teams, and promotional campaigns.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-square-rotated svc-ico"></i>
+        <div class="svc-name">Standee &amp; Display</div>
+        <div class="svc-desc">Professional roll-up standees, display boards, and point-of-sale display materials.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-layers-difference svc-ico"></i>
+        <div class="svc-name">Stationery Printing</div>
+        <div class="svc-desc">Complete branded stationery sets — letterheads, envelopes, notepads, and more.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-award svc-ico"></i>
+        <div class="svc-name">Visiting Card Printing</div>
+        <div class="svc-desc">Glossy, matte, UV-coated, or textured business cards with premium finishing options.</div>
+      </div>
+      <div class="svc-card">
+        <i class="ti ti-calendar svc-ico"></i>
+        <div class="svc-name">Calendar Printing</div>
+        <div class="svc-desc">Customised wall calendars, table calendars, and branded planners for businesses.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESS ══ -->
+<section class="sec" id="process">
+  <div class="sec-inner">
+    <p class="eyebrow">Our Process</p>
+    <h2 class="sec-title">How We Bring Your Vision to Life</h2>
+    <div class="bar"></div>
+    <p class="sec-desc">
+      A transparent, collaborative four-step process that ensures every project is delivered
+      on time, within budget, and exceeding expectations.
+    </p>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-n">01</div>
+        <h3>Consultation &amp; Discovery</h3>
+        <p>We begin with an in-depth consultation to understand your brand, target audience, business goals, and specific design requirements — completely free of charge.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-n">02</div>
+        <h3>Research &amp; Conceptualisation</h3>
+        <p>Our team conducts thorough market research and competitive analysis to develop a unique, strategic design concept that sets your brand apart.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-n">03</div>
+        <h3>Design &amp; Refinement</h3>
+        <p>We present initial design concepts and collaborate closely with you through revisions and refinements until every detail is precisely aligned with your vision.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-n">04</div>
+        <h3>Final Delivery &amp; Printing</h3>
+        <p>We deliver all final design files in every required format — print-ready and digital — and manage the complete printing process if required.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHY US ══ -->
+<section class="sec sec-alt" id="why">
+  <div class="sec-inner">
+    <p class="eyebrow">Why Choose Us</p>
+    <h2 class="sec-title">The M S Pixel Design Difference</h2>
+    <div class="bar"></div>
+    <p class="sec-desc">
+      We do not just create designs — we build visual strategies that help your business grow.
+      Here is why hundreds of clients continue to trust us.
+    </p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-ico"><i class="ti ti-medal"></i></div>
+        <div>
+          <h3>8+ Years of Expertise</h3>
+          <p>Over eight years of delivering award-winning design solutions across diverse industries.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-ico"><i class="ti ti-refresh"></i></div>
+        <div>
+          <h3>Unlimited Revisions</h3>
+          <p>We refine your design until you are completely satisfied — no compromise, no hidden charges.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-ico"><i class="ti ti-clock"></i></div>
+        <div>
+          <h3>On-Time Delivery</h3>
+          <p>We respect your deadlines. Every project is planned and executed to ensure timely delivery.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-ico"><i class="ti ti-currency-rupee"></i></div>
+        <div>
+          <h3>Transparent Pricing</h3>
+          <p>Competitive, honest pricing with no hidden costs. You know exactly what you are paying for.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-ico"><i class="ti ti-layers-union"></i></div>
+        <div>
+          <h3>One-Stop Studio</h3>
+          <p>Design and printing under one roof — saving you time, effort, and coordination overhead.</p>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-ico"><i class="ti ti-headset"></i></div>
+        <div>
+          <h3>Dedicated Support</h3>
+          <p>A responsive team that is always available to address your queries and provide swift assistance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section class="sec" id="reviews">
+  <div class="sec-inner">
+    <p class="eyebrow">Client Testimonials</p>
+    <h2 class="sec-title">What Our Clients Say About Us</h2>
+    <div class="bar"></div>
+    <p class="sec-desc">
+      The success of our clients is the true measure of our work. Here is what some of
+      them have shared about their experience with M S Pixel Design.
+    </p>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>M S Pixel Design transformed our brand with a stunning logo and complete identity package. The quality of their work far exceeded our expectations, and the team was an absolute pleasure to collaborate with.</blockquote>
+        <div class="testi-author">
+          <div class="testi-avatar">R</div>
+          <div>
+            <div class="testi-name">Ramesh Sharma</div>
+            <div class="testi-role">Owner, RS Traders — Ambala</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>The product catalogue and brochure they designed for us was outstanding. Our sales team now walks into client meetings with complete confidence. I would highly recommend M S Pixel Design to any business serious about its brand.</blockquote>
+        <div class="testi-author">
+          <div class="testi-avatar">P</div>
+          <div>
+            <div class="testi-name">Priya Mehta</div>
+            <div class="testi-role">Founder, Priya Boutique — Haryana</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>Within one week of distributing the flyers and price lists designed by M S Pixel Design, our enquiries doubled. Their creative approach, attention to detail, and professional turnaround are simply unmatched.</blockquote>
+        <div class="testi-author">
+          <div class="testi-avatar">A</div>
+          <div>
+            <div class="testi-name">Ajay Verma</div>
+            <div class="testi-role">Director, AV Foods — Ambala Cantt</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section class="sec contact-sec" id="contact">
+  <div class="sec-inner">
+    <p class="eyebrow">Get In Touch</p>
+    <h2 class="sec-title">Let's Create Something Exceptional Together</h2>
+    <div class="bar"></div>
+    <p class="sec-desc">
+      Reach out today for a free, no-obligation consultation. Our team is ready to understand
+      your requirements and deliver a solution that elevates your brand.
+    </p>
+    <div class="contact-layout">
+      <!-- LEFT -->
+      <div>
+        <div class="addr-card">
+          <i class="ti ti-map-pin"></i>
+          <div>
+            <div class="addr-lbl">Studio Address</div>
+            <div class="addr-val">1523, Defence Colony, Sector-A,<br>Ambala Cantt, Haryana &mdash; 133001</div>
+          </div>
+        </div>
+        <div class="phones-col">
+          <a class="ph-row" href="tel:+919729294772">
+            <i class="ti ti-phone"></i> +91 97292 94772
+          </a>
+          <a class="ph-row" href="tel:+919588714725">
+            <i class="ti ti-phone"></i> +91 95887 14725
+          </a>
+          <a class="ph-row" href="tel:+917988127988">
+            <i class="ti ti-phone"></i> +91 79881 27988
+          </a>
+          <a class="ph-row" href="mailto:mspixelstudio888@gmail.com">
+            <i class="ti ti-mail"></i> mspixelstudio888@gmail.com
+          </a>
+        </div>
+        <div class="social-row">
+          <a class="soc-btn" href="https://instagram.com/ms_pixels_studio" target="_blank">
+            <i class="ti ti-brand-instagram"></i> @ms_pixels_studio
+          </a>
+          <a class="soc-btn" href="https://wa.me/919729294772" target="_blank">
+            <i class="ti ti-brand-whatsapp"></i> WhatsApp
+          </a>
+        </div>
+        <div class="map-placeholder" style="margin-top:1.5rem;">
+          <i class="ti ti-map-2"></i>
+          <p>1523, Defence Colony, Sector-A, Ambala Cantt — 133001</p>
+          <a href="https://maps.google.com/?q=Defence+Colony+Sector+A+Ambala+Cantt+Haryana+133001" target="_blank">
+            Open in Google Maps &rarr;
+          </a>
+        </div>
+      </div>
+      <!-- RIGHT -->
+      <div class="cta-box">
+        <i class="ti ti-send" style="font-size:2.5rem;color:var(--orange);margin-bottom:.8rem;display:block;"></i>
+        <h3>Request a Free Quote</h3>
+        <p>Tell us about your project and we will get back to you within 24 hours with a detailed quote — completely free of charge.</p>
+        <a class="btn-p" href="https://wa.me/919729294772?text=Hello%2C%20I%20would%20like%20a%20free%20quote%20from%20M%20S%20Pixel%20Design." target="_blank">
+          <i class="ti ti-brand-whatsapp" style="margin-right:6px;"></i>WhatsApp Us Now
+        </a>
+        <a class="btn-g" href="mailto:mspixelstudio888@gmail.com">
+          <i class="ti ti-mail" style="margin-right:6px;"></i>Send Us an Email
+        </a>
+        <div class="hours-row">
+          <i class="ti ti-clock"></i>
+          Available Monday – Saturday &nbsp;|&nbsp; 9:00 AM – 7:00 PM
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-brand">M S <span>Pixel</span> Design</div>
+  <div class="footer-divider"></div>
+  <p>Professional Graphic Designing &amp; Printing Studio</p>
+  <p>1523, Defence Colony, Sector-A, Ambala Cantt, Haryana &mdash; 133001</p>
+  <p style="margin-top:.6rem;">
+    <a href="tel:+919729294772">+91 97292 94772</a> &nbsp;&middot;&nbsp;
+    <a href="tel:+919588714725">+91 95887 14725</a> &nbsp;&middot;&nbsp;
+    <a href="tel:+917988127988">+91 79881 27988</a>
+  </p>
+  <p style="margin-top:.4rem;">
+    <a href="mailto:mspixelstudio888@gmail.com">mspixelstudio888@gmail.com</a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://instagram.com/ms_pixels_studio" target="_blank">@ms_pixels_studio</a>
+  </p>
+  <p style="margin-top:1.2rem; font-size:11.5px; opacity:.6;">
+    &copy; 2025 M S Pixel Design. All Rights Reserved.
+    &nbsp;&middot;&nbsp; Designing Dreams, Printing Reality.
+  </p>
+</footer>
+
+<!-- ══ WHATSAPP FLOAT ══ -->
+<a class="wa-btn" href="https://wa.me/919729294772?text=Hello%2C%20I%20would%20like%20a%20free%20quote%20from%20M%20S%20Pixel%20Design." target="_blank" title="Chat on WhatsApp">
+  <div class="wa-tooltip">Chat with us</div>
+  <i class="ti ti-brand-whatsapp"></i>
+</a>
+
+</body>
+</html>
